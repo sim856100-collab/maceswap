@@ -34,7 +34,7 @@ public final class AtlantisMeetUp implements ModInitializer {
     public static final Item STORM_COMPASS = registerRelic("storm_compass", Rarity.EPIC, Power.STORM, 10);
     public static final Item SHADOW_PENDANT = registerRelic("shadow_pendant", Rarity.EPIC, Power.SHADOW, 16);
     public static final Item EMBER_LANTERN = registerRelic("ember_lantern", Rarity.RARE, Power.EMBER, 12);
-    public static final Item CRYSTAL_LENS = registerRelic("crystal_lens", Rarity.LEGENDARY, Power.CRYSTAL, 35);
+    public static final Item CRYSTAL_LENS = registerRelic("crystal_lens", Rarity.EPIC, Power.CRYSTAL, 35);
 
     public static final ResourceKey<CreativeModeTab> ATLANTIS_TAB_KEY =
             ResourceKey.create(Registries.CREATIVE_MODE_TAB, id("atlantis_meetup"));
