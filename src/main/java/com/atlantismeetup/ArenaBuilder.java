@@ -20,8 +20,8 @@ public final class ArenaBuilder {
                 oldSpawn.getX(), oldSpawn.getY() - 1, oldSpawn.getZ() + CENTER_FROM_SPAWN);
         if (level.getBlockState(expectedCenter.above(2)).is(Blocks.BEACON)) return;
 
-        int floorY = Math.max(level.getMinBuildHeight() + 8,
-                Math.min(oldSpawn.getY() + 12, level.getMaxBuildHeight() - 24));
+        int floorY = Math.max(level.getMinY() + 8,
+                Math.min(oldSpawn.getY() + 12, level.getMaxY() - 24));
         BlockPos center = new BlockPos(oldSpawn.getX(), floorY, oldSpawn.getZ() + 88);
         build(level, center);
 
@@ -54,7 +54,7 @@ public final class ArenaBuilder {
         BlockPos center = getCenter(level);
         int x = center.getX() + (leftSide ? -18 : 18);
         player.teleportTo(level, x + 0.5, center.getY() + 1.0, center.getZ() + 0.5,
-                Set.of(), leftSide ? 90.0F : -90.0F, 0.0F, true);
+                Set.of(), leftSide ? -90.0F : 90.0F, 0.0F, true);
     }
 
     private static void build(ServerLevel level, BlockPos center) {
