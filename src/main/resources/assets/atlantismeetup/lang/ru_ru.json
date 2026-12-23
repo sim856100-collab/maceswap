@@ -1,9 +1,9 @@
 {
   "itemGroup.atlantismeetup.atlantis_meetup": "Atlantis MeetUp",
-  "item.atlantismeetup.wind_orb": "Сфера ветра",
-  "item.atlantismeetup.frost_sigil": "Ледяная печать",
-  "item.atlantismeetup.storm_compass": "Штормовой компас",
-  "item.atlantismeetup.shadow_pendant": "Теневой кулон",
-  "item.atlantismeetup.ember_lantern": "Фонарь углей",
-  "item.atlantismeetup.crystal_lens": "Кристальная линза"
+  "item.atlantismeetup.wind_orb": "Реактивные ботинки",
+  "item.atlantismeetup.frost_sigil": "Ледяной глайдер",
+  "item.atlantismeetup.storm_compass": "Штормовой ускоритель",
+  "item.atlantismeetup.shadow_pendant": "Теневая накидка",
+  "item.atlantismeetup.ember_lantern": "Огненный ранец",
+  "item.atlantismeetup.crystal_lens": "Кристалл захвата"
 }

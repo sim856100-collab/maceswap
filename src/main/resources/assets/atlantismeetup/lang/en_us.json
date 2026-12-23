@@ -1,9 +1,9 @@
 {
   "itemGroup.atlantismeetup.atlantis_meetup": "Atlantis MeetUp",
-  "item.atlantismeetup.wind_orb": "Wind Orb",
-  "item.atlantismeetup.frost_sigil": "Frost Sigil",
-  "item.atlantismeetup.storm_compass": "Storm Compass",
-  "item.atlantismeetup.shadow_pendant": "Shadow Pendant",
-  "item.atlantismeetup.ember_lantern": "Ember Lantern",
-  "item.atlantismeetup.crystal_lens": "Crystal Lens"
+  "item.atlantismeetup.wind_orb": "Wind Boots",
+  "item.atlantismeetup.frost_sigil": "Frost Glider",
+  "item.atlantismeetup.storm_compass": "Storm Booster",
+  "item.atlantismeetup.shadow_pendant": "Shadow Cape",
+  "item.atlantismeetup.ember_lantern": "Ember Pack",
+  "item.atlantismeetup.crystal_lens": "Capture Crystal"
 }
