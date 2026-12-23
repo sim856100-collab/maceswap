@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="ultimateminigames"
+version="1.0.0"
+displayName="Ultimate Minigames"
+description='''A collection of minigames for Minecraft Forge 1.20.1.'''
