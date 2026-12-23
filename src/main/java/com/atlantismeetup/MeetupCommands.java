@@ -19,19 +19,21 @@ public final class MeetupCommands {
     private MeetupCommands() {}
 
     public static void register() {
-        CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
-                dispatcher.register(Commands.literal("atlantis")
-                        .then(Commands.literal("start")
-                                .then(Commands.literal("solo")
-                                        .executes(context -> startSolo(context.getSource())))
-                                .then(Commands.literal("duo")
-                                        .then(Commands.argument("friend", EntityArgument.player())
-                                                .executes(context -> startDuo(context.getSource(),
-                                                        EntityArgument.getPlayer(context, "friend"))))))
-                        .then(Commands.literal("status")
-                                .executes(context -> status(context.getSource())))
-                        .then(Commands.literal("stop")
-                                .executes(context -> stop(context.getSource()))));
+        CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
+            dispatcher.register(Commands.literal("atlantis")
+                    .then(Commands.literal("start")
+                            .then(Commands.literal("solo")
+                                    .executes(context -> startSolo(context.getSource())))
+                            .then(Commands.literal("duo")
+                                    .then(Commands.argument("friend", EntityArgument.player())
+                                            .executes(context -> startDuo(
+                                                    context.getSource(),
+                                                    EntityArgument.getPlayer(context, "friend"))))))
+                    .then(Commands.literal("status")
+                            .executes(context -> status(context.getSource())))
+                    .then(Commands.literal("stop")
+                            .executes(context -> stop(context.getSource()))));
+        });
     }
 
     private static int startSolo(CommandSourceStack source) throws CommandSyntaxException {
@@ -82,7 +84,9 @@ public final class MeetupCommands {
         Session previous = SESSIONS.get(playerId);
         if (previous != null) {
             SESSIONS.remove(previous.host());
-            if (previous.partner() != null) SESSIONS.remove(previous.partner());
+            if (previous.partner() != null) {
+                SESSIONS.remove(previous.partner());
+            }
         }
     }
 
