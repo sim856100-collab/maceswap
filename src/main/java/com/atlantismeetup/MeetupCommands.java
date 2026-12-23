@@ -10,24 +10,33 @@ public final class MeetupCommands {
     private MeetupCommands() {}
 
     public static void register() {
-        CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
-                dispatcher.register(Commands.literal("atlantis")
-                        .then(Commands.literal("setup")
-                                .executes(context -> setup(context.getSource().getPlayerOrException())))
-                        .then(Commands.literal("lobby")
-                                .executes(context -> lobby(context.getSource().getPlayerOrException())))
-                        .then(Commands.literal("start")
-                                .then(Commands.literal("solo")
-                                        .executes(context -> solo(context.getSource().getPlayerOrException())))
-                                .then(Commands.literal("duo")
-                                        .then(Commands.argument("friend", EntityArgument.player())
-                                                .executes(context -> duo(
-                                                        context.getSource().getPlayerOrException(),
-                                                        EntityArgument.getPlayer(context, "friend"))))))
-                        .then(Commands.literal("status")
-                                .executes(context -> status(context.getSource().getPlayerOrException())))
-                        .then(Commands.literal("stop")
-                                .executes(context -> stop(context.getSource().getPlayerOrException()))));
+        CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
+            var root = Commands.literal("atlantis");
+
+            root.then(Commands.literal("setup")
+                    .executes(context -> setup(context.getSource().getPlayerOrException())));
+
+            root.then(Commands.literal("lobby")
+                    .executes(context -> lobby(context.getSource().getPlayerOrException())));
+
+            var start = Commands.literal("start");
+            start.then(Commands.literal("solo")
+                    .executes(context -> solo(context.getSource().getPlayerOrException())));
+            start.then(Commands.literal("duo")
+                    .then(Commands.argument("friend", EntityArgument.player())
+                            .executes(context -> duo(
+                                    context.getSource().getPlayerOrException(),
+                                    EntityArgument.getPlayer(context, "friend")))));
+            root.then(start);
+
+            root.then(Commands.literal("status")
+                    .executes(context -> status(context.getSource().getPlayerOrException())));
+
+            root.then(Commands.literal("stop")
+                    .executes(context -> stop(context.getSource().getPlayerOrException())));
+
+            dispatcher.register(root);
+        });
     }
 
     private static int setup(ServerPlayer player) {
