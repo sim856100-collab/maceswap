@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "maceswap",
+  "id": "atlantismeetup",
   "version": "${version}",
-  "name": "MaceSwap",
-  "description": "Automatically selects a mace for a falling sword attack and restores the previous hotbar slot.",
-  "authors": ["you"],
+  "name": "Atlantis MeetUp",
+  "description": "A fantasy PvP meetup mod with custom relics and solo/duo play.",
+  "authors": ["Atlantis MeetUp Team"],
   "license": "MIT",
-  "environment": "client",
+  "environment": "*",
   "entrypoints": {
-    "client": ["com.you.maceswap.MaceSwapMod"]
+    "main": [
+      "com.atlantismeetup.AtlantisMeetUp"
+    ]
   },
-  "mixins": ["maceswap.mixins.json"],
   "depends": {
-    "fabricloader": ">=0.16.0",
-    "fabric-api": "*",
-    "minecraft": "~1.21.1",
-    "java": ">=21"
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
   }
 }
