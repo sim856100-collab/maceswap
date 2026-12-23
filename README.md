@@ -1,4 +1,4 @@
-# Atlantis MeetUp
+# Atlantis MeetUp — Minecraft 1.21.11
 
 Fabric mod for **Minecraft Java 1.21.11**.
 
