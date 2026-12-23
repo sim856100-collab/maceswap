@@ -2,29 +2,25 @@
 
 Fabric mod for **Minecraft Java 1.21.11**.
 
-## Current project status
+## Included in this build
 
-This is the first project scaffold. It registers the Atlantis MeetUp creative tab and six original relic items:
+- Six original exploration relics with custom 32x32 pixel-art textures.
+- A dedicated **Atlantis MeetUp** Creative Mode tab.
+- No crafting recipes: every relic is available directly from the Creative tab.
+- Utility effects for movement, exploration, visibility and underwater travel.
+- Basic session presets:
+  - `/atlantis start solo`
+  - `/atlantis start duo <player>`
+  - `/atlantis status`
+  - `/atlantis stop`
 
-- Ветреная булава / Wind Mace
-- Ледяной клинок / Ice Blade
-- Грозовой топор / Storm Axe
-- Теневой кинжал / Shadow Dagger
-- Посох лавы / Lava Staff
-- Кристальный лук / Crystal Bow
+The solo/duo commands register participants for a meetup session. This release is an exploration-focused foundation; it does not add combat mechanics or a custom arena.
 
-The relics are available from the creative tab. Their custom abilities, rarity presentation, and solo/duo match flow are the next development steps.
+## Install
 
-## Build
+1. Install Fabric Loader for Minecraft 1.21.11.
+2. Install Fabric API for Minecraft 1.21.11.
+3. Put the mod JAR into `.minecraft/mods`.
+4. Launch the Fabric profile.
 
-Requires Java 21 and Gradle 8.14 or newer.
-
-```bash
-gradle build
-```
-
-The remapped mod JAR is created in `build/libs/`.
-
-## GitHub Actions
-
-Every push to the project branch runs the build and uploads the JAR as a workflow artifact.
+All item artwork in this project is original pixel art created for Atlantis MeetUp.

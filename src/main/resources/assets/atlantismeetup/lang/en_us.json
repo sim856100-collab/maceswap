@@ -1,9 +1,9 @@
 {
-  "item.atlantismeetup.wind_mace": "Wind Mace",
-  "item.atlantismeetup.ice_blade": "Ice Blade",
-  "item.atlantismeetup.storm_axe": "Storm Axe",
-  "item.atlantismeetup.shadow_dagger": "Shadow Dagger",
-  "item.atlantismeetup.lava_staff": "Lava Staff",
-  "item.atlantismeetup.crystal_bow": "Crystal Bow",
-  "itemGroup.atlantismeetup.atlantis_meetup": "Atlantis MeetUp"
+  "itemGroup.atlantismeetup.atlantis_meetup": "Atlantis MeetUp",
+  "item.atlantismeetup.wind_orb": "Wind Orb",
+  "item.atlantismeetup.frost_sigil": "Frost Sigil",
+  "item.atlantismeetup.storm_compass": "Storm Compass",
+  "item.atlantismeetup.shadow_pendant": "Shadow Pendant",
+  "item.atlantismeetup.ember_lantern": "Ember Lantern",
+  "item.atlantismeetup.crystal_lens": "Crystal Lens"
 }

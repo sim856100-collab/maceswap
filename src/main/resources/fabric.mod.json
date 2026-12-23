@@ -3,7 +3,7 @@
   "id": "atlantismeetup",
   "version": "${version}",
   "name": "Atlantis MeetUp",
-  "description": "A fantasy PvP meetup mod with custom relics and solo/duo play.",
+  "description": "A fantasy exploration meetup mod with six original utility relics and solo/duo sessions.",
   "authors": ["Atlantis MeetUp Team"],
   "license": "MIT",
   "environment": "*",
